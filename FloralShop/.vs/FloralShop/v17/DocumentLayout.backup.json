@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\admin\\editbouquet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\admin\\editbouquet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\admin\\bouquets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\admin\\bouquets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\admin\\addbouquet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\admin\\addbouquet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\data\\flowershopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:data\\flowershopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|c:\\users\\dell\\desktop\\floralshop\\floralshop\\floralshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{822E22E9-CAEB-4662-A3F4-D440F7F5AB45}|FloralShop.csproj|solutionrelative:floralshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Controllers\\AdminController.cs*",
+              "RelativeToolTip": "Controllers\\AdminController.cs*",
+              "ViewState": "AgIAADsAAACAZmZmZiYxwGkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T13:10:53.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bouquets.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Admin\\Bouquets.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Bouquets.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Admin\\Bouquets.cshtml*",
+              "RelativeToolTip": "Views\\Admin\\Bouquets.cshtml*",
+              "ViewState": "AgIAAB4AAAAwZmZmZiYwwCsAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T16:06:16.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddBouquet.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Admin\\AddBouquet.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AddBouquet.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Admin\\AddBouquet.cshtml*",
+              "RelativeToolTip": "Views\\Admin\\AddBouquet.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T16:06:47.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Shared\\_AdminLayout.cshtml*",
+              "RelativeToolTip": "Views\\Shared\\_AdminLayout.cshtml*",
+              "ViewState": "AgIAAAgAAAAAAgAAAIAlwBYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T13:38:06.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditBouquet.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Admin\\EditBouquet.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EditBouquet.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Admin\\EditBouquet.cshtml*",
+              "RelativeToolTip": "Views\\Admin\\EditBouquet.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T16:07:19.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T16:07:49.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T16:17:36.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABQAAAAA/////38ZwAIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T15:56:54.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T10:21:26.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T10:16:36.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T13:25:48.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "Views\\User\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T13:32:40.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\User\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\User\\Register.cshtml",
+              "RelativeToolTip": "Views\\User\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T13:32:28.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FlowerShopContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Data\\FlowerShopContext.cs",
+              "RelativeDocumentMoniker": "Data\\FlowerShopContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Data\\FlowerShopContext.cs",
+              "RelativeToolTip": "Data\\FlowerShopContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T12:34:27.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-16T13:12:52.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T10:21:06.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FloralShop.csproj",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\FloralShop.csproj",
+              "RelativeDocumentMoniker": "FloralShop.csproj",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\FloralShop\\FloralShop\\FloralShop.csproj",
+              "RelativeToolTip": "FloralShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-16T13:24:44.898Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
